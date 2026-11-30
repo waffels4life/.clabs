@@ -1,8 +1,15 @@
-# CLion
+# IDE
 .idea/
+.vscode/
 
 # CMake build directories
+build/
 cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeLists.txt
+cmake_install.cmake
+compile_commands.json
 
 # Compiled binaries and object files
 *.exe
@@ -15,12 +22,3 @@ cmake-build-*/
 
 # Debug symbols
 *.pdb
-
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-compile_commands.json
-
-CMakeLists.txt

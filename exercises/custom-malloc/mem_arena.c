@@ -1,5 +1,5 @@
 #include <stddef.h>
-#include "mem_arena.h"
+#include "../../include/mem_arena.h"
 #define ARENA_CAPACITY 128
 
 static unsigned char memory[ARENA_CAPACITY];

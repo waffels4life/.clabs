@@ -2,13 +2,65 @@
 
 A collection of C exercises, experiments, and questionable decisions.
 
-## What is this?
-
 An attempt to understand C beyond making the compiler shut up.
 
 Pointers. Memory. Data structures. Undefined behavior.
 
-The usual suspects.
+## Build
+
+Requires CMake 3.20+ and a C compiler (duh).
+
+```bash
+cmake -S . -B build
+cmake --build build
+```
+
+## Run
+
+The default target demonstrates the tiny fixed-size arena allocator:
+
+```bash
+./build/clabs
+```
+
+Run the process-state exercise:
+
+```bash
+./build/process_exercise
+```
+
+Run the function-pointer exercise:
+
+```bash
+./build/function_pointers_exercise
+```
+
+On Windows, executables are typically located in `build/Debug/` or `build/Release/`
+when using a multi-configuration generator such as Visual Studio.
+
+## Project Structure
+
+```text
+.clab/
+├── CMakeLists.txt
+├── README.md
+├── include/
+│   └── mem_arena.h
+├── src/
+│   ├── main.c
+│   └── mem_arena.c
+└── exercises/
+    ├── process/
+    │   ├── main.c
+    │   └── process.c
+    └── function-pointers/
+        ├── main.c
+        └── ptrfun.c
+```
+
+- `include/` — public headers shared by source files.
+- `src/` — the main application and its implementation.
+- `exercises/` — small, independently runnable learning exercises.
 
 ## Objectives
 
@@ -17,18 +69,6 @@ The usual suspects.
 - Figure out what the machine actually does.
 - Write code that works for the right reasons.
 - Survive undefined behavior.
-
-## Repository Structure
-
-```text
-CLabratory/
-├── main.c          <- the main character
-├── ptrfun.c        <- there is a fun in the name but nothing fun in pointer to functions
-├── process.c       <- here to help me with OS lessons
-└── README.md
-```
-
-The structure will evolve as the experiments get more complicated.
 
 ## Ground Rules
 

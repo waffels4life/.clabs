@@ -50,6 +50,9 @@ when using a multi-configuration generator such as Visual Studio.
 │   ├── main.c
 │   └── mem_arena.c
 └── exercises/
+    ├── dynamic-array
+    │   ├── dynmc_array.c
+    │   └── heap_basic.c
     ├── process/
     │   ├── main.c
     │   └── process.c
